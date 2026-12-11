@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Dan's GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 34, Total Commits  : 5107, Total PRs: 151, Total Issues: 341, Contributed to (last year): 8</desc>
+        <desc id="descId">Total Stars Earned: 34, Total Commits  : 5134, Total PRs: 151, Total Issues: 341, Contributed to (last year): 8</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 89.29339871001291;
+        stroke-dashoffset: 89.27086357939442;
       }
     }
   
